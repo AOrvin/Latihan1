@@ -1,0 +1,71 @@
+ Laporan Statistik Sistem File
+
+ Tanggal: Sen 17 Nov 2025 19:04:41 WITA 
+ Jumlah File:  
+2591
+ Jumlah Folder: 
+432
+ Ukuran Total Direktori: 
+96K	documents/
+24K	images/
+24K	archives/
+24K	logs/
+ Daftar File: 
+archives:
+total 20K
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 arsip1.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 arsip2.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 arsip3.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 arsip4.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 arsip5.zip
+
+documents:
+total 32K
+drwxrwxr-x 2 aril aril 4,0K Nov 17 18:34 archives
+-rw-rw-r-- 1 aril aril   12 Nov 17 18:04 file1.csv
+-rw-rw-r-- 1 aril aril   12 Nov 17 18:04 file2.csv
+-rw-rw-r-- 1 aril aril   12 Nov 17 18:04 file3.csv
+-rw-rw-r-- 1 aril aril   12 Nov 17 18:04 file4.csv
+-rw-rw-r-- 1 aril aril   12 Nov 17 18:04 file5.csv
+drwxrwxr-x 2 aril aril 4,0K Nov 17 18:34 images
+drwxrwxr-x 2 aril aril 4,0K Nov 17 18:34 logs
+
+documents/archives:
+total 20K
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 arsip1.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 arsip2.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 arsip3.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 arsip4.zip
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 arsip5.zip
+
+documents/images:
+total 20K
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 foto1.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 foto2.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 foto3.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 foto4.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 foto5.jpg
+
+documents/logs:
+total 20K
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 log1.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 log2.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 log3.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 log4.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:34 log5.txt
+
+images:
+total 20K
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 foto1.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 foto2.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 foto3.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 foto4.jpg
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:05 foto5.jpg
+
+logs:
+total 20K
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:06 log1.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:06 log2.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:06 log3.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:06 log4.txt
+-rw-rw-r-- 1 aril aril 12 Nov 17 18:06 log5.txt
